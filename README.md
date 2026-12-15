@@ -1,6 +1,8 @@
 # Can I show my AI-built app to friends?
 
-Ask your assistant what the evidence supports and what to check next. It can only see what you share here.
+> **Experimental Preview** — This guide has had limited testing with fictional inputs. No human beginner has tested the first steps, and the four planned review cycles have yet to be evaluated. A report cannot certify your app or clear it for release.
+
+Ask your assistant what the evidence supports and what to check next. Only share excerpts you have reviewed and can disclose. Your AI provider receives what you send. Even with tools off, a new chat may use saved memories or other context.
 
 **Example for a notes app.** “Wait before sharing real notes. The tests skipped the check for private notes. Ask for that result on the version you plan to show.” If you built it yourself, consider demonstrating with made-up notes in a separate demo disconnected from real data.
 
