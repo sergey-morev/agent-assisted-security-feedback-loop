@@ -1,4 +1,4 @@
-# Can I show my AI-built app to friends?
+# How can I review the security of my AI-built app?
 
 > **Experimental Preview** — This guide has had limited testing with fictional inputs. No human beginner has tested the first steps, and the four planned review cycles have yet to be evaluated. A report cannot certify your app or clear it for release.
 
@@ -42,4 +42,11 @@ Use a reviewed copy of the guide. On GitHub, press `y` while viewing the file to
 
 No installation, automation or persistent memory is required. The guide cannot enforce permissions or certify safety. A connected review requires a [separate agreement](AGENT_WORK_ORDER.md).
 
-[Example](EXAMPLE.md) · [Report](REPORT_TEMPLATE.md) · [Checks](CHECKS.md) · [Text exercises for fictional data only](BEHAVIOR_EVALS.md) · [Sources](REFERENCES.md) · [Terms](LICENSE.md)
+[Example](EXAMPLE.md) · [Report](REPORT_TEMPLATE.md) · [Checks](CHECKS.md) · [Text exercises for fictional data only](BEHAVIOR_EVALS.md) · [Sources](REFERENCES.md)
+
+## Licensing
+
+- [CC BY 4.0](LICENSES/CC-BY-4.0.txt) — original methodology, documentation and synthetic JSON examples.
+- [MIT](LICENSES/MIT.txt) — original Python code and tests.
+
+See [LICENSE.md](LICENSE.md) for the full licensing scope.
